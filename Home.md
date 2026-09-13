@@ -59,7 +59,7 @@ import { defineConfig } from "allislet";
 export default defineConfig({
   id: "my-sdk-app",
   name: "Dev Tools Suite",
-  version: "v1.0.0-alpha",
+  version: "v1.0.0",
   theme: {
     mode: "dark",
     accentColor: "#6ea8fe",
